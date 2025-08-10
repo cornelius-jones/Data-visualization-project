@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Minority Representation — Tableau Embed</title>
+    <style>
+      :root{--max-width:1100px}
+      body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;line-height:1.4;margin:0;padding:24px;background:#f6f7fb;color:#111}
+      .wrapper{max-width:var(--max-width);margin:0 auto}
+      h1{font-size:20px;margin:0 0 12px}
+      p{margin:0 0 18px;color:#333}
+      .viz-container{background:white;border-radius:8px;box-shadow:0 6px 24px rgba(28,31,41,0.08);padding:12px}
+      /* make the embedded viz responsive */
+      .tableauPlaceholder{width:100%!important;max-width:1016px;margin:0 auto}
+      .tableauPlaceholder img{max-width:100%;height:auto}
+    </style>
+  </head>
+  <body>
+    <div class="wrapper">
+      <h1>Minority Representation in America — Embedded Tableau</h1>
+      <p>Interactive Tableau visualization embedded below. If the interactive view fails to load, a static image will display instead.</p>
+
+      <div class="viz-container">
+
+        <!-- BEGIN provided embed code -->
+        <div class='tableauPlaceholder' id='viz1754865742766' style='position: relative'>
+          <noscript>
+            <a href='#'>
+              <img alt='Minority Representation in America ' src='https://public.tableau.com/static/images/Po/Populationdata_17547617867270/MinorityRepresentationinAmerica/1_rss.png' style='border: none' />
+            </a>
+          </noscript>
+          <object class='tableauViz'  style='display:none;'>
+            <param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' />
+            <param name='embed_code_version' value='3' />
+            <param name='site_root' value='' />
+            <param name='name' value='Populationdata_17547617867270/MinorityRepresentationinAmerica' />
+            <param name='tabs' value='no' />
+            <param name='toolbar' value='yes' />
+            <param name='static_image' value='https://public.tableau.com/static/images/Po/Populationdata_17547617867270/MinorityRepresentationinAmerica/1.png' />
+            <param name='animate_transition' value='yes' />
+            <param name='display_static_image' value='yes' />
+            <param name='display_spinner' value='yes' />
+            <param name='display_overlay' value='yes' />
+            <param name='display_count' value='yes' />
+            <param name='language' value='en-US' />
+          </object>
+        </div>
+        <!-- END provided embed code -->
+
+      </div>
+
+      <p style="margin-top:14px;color:#666;font-size:13px">Notes: the embed script loads Tableau's viz JS. If the viz does not appear, check network access to <code>public.tableau.com</code>.</p>
+    </div>
+
+    <script>
+      // Responsive sizing for the embedded Tableau viz
+      (function(){
+        var divElement = document.getElementById('viz1754865742766');
+        var vizElement = divElement.getElementsByTagName('object')[0];
+
+        // If the object hasn't been revealed by the Tableau script yet, show it
+        vizElement.style.display = 'block';
+
+        // original dimensions from the embed: 1016 x 991
+        var ORIGINAL_WIDTH = 1016;
+        var ORIGINAL_HEIGHT = 991;
+        var aspect = ORIGINAL_HEIGHT / ORIGINAL_WIDTH;
+
+        function resizeViz(){
+          var containerWidth = Math.min(divElement.clientWidth, ORIGINAL_WIDTH);
+          vizElement.style.width = containerWidth + 'px';
+          vizElement.style.height = Math.round(containerWidth * aspect) + 'px';
+        }
+
+        // initial resize
+        resizeViz();
+        // resize on window changes
+        window.addEventListener('resize', resizeViz);
+
+        // load Tableau's script (the original embed included this)
+        var scriptElement = document.createElement('script');
+        scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
+        scriptElement.async = true;
+        vizElement.parentNode.insertBefore(scriptElement, vizElement);
+      })();
+    </script>
+
+  </body>
+</html>
